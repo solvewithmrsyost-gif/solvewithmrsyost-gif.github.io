@@ -4,14 +4,17 @@
     "title": "Solving One-Step Equations",
     "course": "Algebra 1",
     "keywords": "algebra 1 solving one-step equations equations inverse operations",
-    "intro": "",
+    "intro": "Learn how to solve one-step equations using inverse operations to isolate the variable while keeping the equation balanced.",
     "notes": "",
     "examples": [],
-    "video": "",
+    "video": "https://youtu.be/iRTMnpxzWEg?si=LrQNf0RZdiJmJRwS",
     "pdf": "",
     "image": "",
     "practice": [],
-    "published": false
+    "published": false,
+    "whyLearn": "Solving one-step equations is the foundation for solving more complex algebraic equations. Understanding inverse operations and how to keep an equation balanced helps you solve problems accurately and confidently. These skills can also be used in everyday situations involving money, measurements, and unknown quantities.",
+    "organizerPdf": "resources/1796081261718-_One-Step-Equations--Graphic-Organizer.pdf",
+    "guidedNotes": ""
   },
   {
     "id": "solving-multi-step-equations",
